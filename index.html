@@ -1,24 +1,523 @@
-<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cartellino — Supporto</title><meta name="description" content="Cartellino: Come si usa Cartellino. Le presenze dei dipendenti sul tuo iPhone, tutto in locale.">
-<style>:root{--bg:#F3F4F6;--card:#fff;--t:#111827;--m:#4B5563;--b:#E5E7EB;--p:#1D4ED8;--s:#E9EBEF}
-@media (prefers-color-scheme:dark){:root{--bg:#0B0D10;--card:#15191E;--t:#F3F4F6;--m:#A3AAB5;--b:#262C33;--p:#3B82F6;--s:#20262D}}
-body{margin:0;background:var(--bg);color:var(--t);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
-.w{max-width:44rem;margin:0 auto;padding:28px 16px 56px}header{display:flex;align-items:center;gap:12px;margin-bottom:8px}
-.ico{width:52px;height:52px;border-radius:12px;background:#1D4ED8;display:flex;align-items:center;justify-content:center;flex:none}
-h1{font-size:26px;line-height:1.2;margin:0}h2{font-size:19px;margin:28px 0 6px}p,li{margin:0 0 10px;color:var(--m)}
-.ev{background:var(--s);border-radius:12px;padding:14px 16px;margin:18px 0}.ev p{color:var(--t);margin:0}
-a{color:var(--p)}ul{padding-left:20px}nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin:6px 0 18px;font-size:15px}
-nav a[aria-current]{color:var(--t);font-weight:600;text-decoration:none}footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--b);font-size:14px;color:var(--m)}</style></head><body><div class="w"><header><div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5" fill="#fff"/><path d="M8.5 12.5l2.4 2.4 4.6-5" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h1>Guida e domande frequenti</h1></header>
-<nav><a href="./" aria-current="page">Guida e domande frequenti</a><a href="./privacy/">Informativa privacy</a><a href="./condizioni/">Condizioni d'uso</a></nav>
-<p>Cartellino tiene le presenze dei tuoi dipendenti. Ogni sera segni chi ha lavorato e a fine mese hai già i giorni di ognuno, pronti per il commercialista.</p>
-<h2>Come funziona</h2><ul><li>Nella scheda Dipendenti aggiungi le persone con nome e cognome.</li><li>Nella scheda Oggi, ogni sera, tocchi presente o assente per ognuno. Per chi è assente puoi indicare il motivo (ferie, malattia, riposo, permesso) toccando «+ motivo» o tenendo premuta la X. Per chi è presente puoi segnare un permesso a ore (vedi sotto). Se la squadra è quella del giorno prima, la copi con un tocco. Poi confermi la giornata.</li><li>Nella scheda Mese vedi la griglia con i giorni di ognuno (le assenze con la lettera del motivo, i permessi a ore con una «h») e quelli rimasti in sospeso, ed esporti il foglio Excel con i totali di presenze, ferie, malattia, riposo, permessi e ore di permesso da mandare al commercialista.</li><li>Nelle Impostazioni scegli l'orario del promemoria serale, i giorni di chiusura del locale e gestisci i backup.</li></ul>
-<h2>Permessi a ore</h2><p>Servono per chi ha lavorato ma non tutto il turno: è entrato più tardi, è uscito prima o si è assentato per qualche ora. La giornata resta una presenza e in più si registrano le ore di permesso. Se invece la persona non ha lavorato per niente, segnala assente con il motivo «permesso».</p><ul><li>Come si segna: nella scheda Oggi, sotto il nome di chi è presente, tocca «+ permesso» oppure tieni premuta la spunta verde. Scegli la durata, da 30 minuti a 4 ore a passi di mezz’ora. Sotto il nome compare, per esempio, «Permesso 1 h».</li><li>Come si cambia o si toglie: tocca di nuovo l’etichetta del permesso. La durata attuale è segnata con ✓; scegline un’altra oppure tocca «Togli il permesso».</li><li>Se segni assente una persona che aveva un permesso, il permesso viene tolto: per quel giorno conta l’assenza.</li><li>«Tutti presenti» e «Copia da ieri» non toccano i permessi già segnati oggi e non copiano quelli del giorno prima: ogni permesso va segnato a mano nel giorno giusto.</li><li>Nella scheda Mese il giorno con permesso ha una «h» sul cerchio verde.</li><li>Nel foglio Excel la cella del giorno mostra P-1 per un’ora di permesso, P-1,5 per un’ora e mezza e così via. La colonna «Ore permesso» somma le ore del mese di ogni dipendente, in ore e decimali (per esempio 2,5 = due ore e mezza).</li></ul>
-<h2>Giorni di chiusura e ferie del locale</h2><p>In Impostazioni → Giorni di chiusura indichi il giorno di riposo settimanale e i periodi di ferie del locale. In quei giorni non arriva il promemoria e non risultano da confermare; nell'export compaiono come «CH». Se qualcuno lavora lo stesso, le presenze si segnano normalmente.</p>
-<h2>Dove finiscono i miei dati?</h2><p>Solo sul tuo iPhone. L'app non ha account, non ha server e non manda niente in rete.</p>
-<h2>Se cambio telefono perdo tutto?</h2><p>No. Ogni giorno l'app salva da sola una copia, e se sull'iPhone è attivo il Backup iCloud dati e copie sono inclusi: li ritrovi su un iPhone nuovo ripristinato dal backup. Per avere anche una copia fuori dal telefono, in Impostazioni → Backup usa «Manda una copia» e salvala dove vuoi (File, iCloud Drive, email); sul telefono nuovo la ripristini dalla stessa schermata.</p>
-<h2>Cosa succede se cancello l'app?</h2><p>Insieme all'app iOS cancella anche i dati e i backup salvati al suo interno. Prima di cancellarla, manda una copia del backup fuori dal telefono.</p>
-<h2>Un dipendente non lavora più con me: lo cancello?</h2><p>Meglio disattivarlo dalla scheda Dipendenti: sparisce dalla lista di ogni giorno, ma i suoi giorni restano nello storico e negli export. Si può eliminare del tutto solo un dipendente senza presenze registrate.</p>
-<h2>Il promemoria serale non arriva</h2><p>Controlla in Impostazioni dell'iPhone → Notifiche → Cartellino che le notifiche siano consentite, e nell'app che il promemoria sia attivo e all'orario giusto.</p>
-<h2>Assistenza</h2><p>Per problemi, dubbi o suggerimenti scrivi a <a href="mailto:naftalina.plus@gmail.com?subject=Cartellino">naftalina.plus@gmail.com</a>.</p>
-<footer>Cartellino è un'app di Giancarlo Di Carlo · Ultimo aggiornamento: 17 dicembre 2026 · <a href="mailto:naftalina.plus@gmail.com?subject=Cartellino">naftalina.plus@gmail.com</a></footer>
-</div></body></html>
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<script>if(!/nomotion/.test(location.search)&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.className="js"</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cartellino — Le presenze del personale su iPhone, gratis</title>
+<meta name="description" content="Ogni sera segni chi ha lavorato con un tocco, a fine mese il foglio Excel per il commercialista è già pronto. Per ristoranti, pizzerie e bar. Gratis, senza account, i dati restano sul tuo iPhone.">
+<meta name="apple-itunes-app" content="app-id=6830867330">
+<meta name="theme-color" content="#1D4ED8">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Cartellino — Le presenze del personale, in un tocco a testa">
+<meta property="og:description" content="Ogni sera segni chi ha lavorato, a fine mese il foglio per il commercialista è già pronto. Gratis per iPhone.">
+<meta property="og:url" content="https://naftalina.github.io/cartellino/">
+<meta property="og:image" content="https://naftalina.github.io/cartellino/img/anteprima.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://naftalina.github.io/cartellino/">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/icona.png">
+<style>
+:root{
+  --blu:#1D4ED8;--blu-scuro:#1E3A8A;--blu-notte:#0B1640;--verde:#16A34A;--verde-scuro:#15803D;--rosso:#B91C1C;
+  --t:#0F172A;--m:#475569;--l:#94A3B8;--b:#E2E8F0;--bg:#FFFFFF;--soft:#F1F5F9;--app:#F3F4F6;
+  --r:20px;--max:1120px;
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--t);font:17px/1.6 var(--font);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.w{max-width:var(--max);margin:0 auto;padding:0 20px}
+h1,h2,h3{letter-spacing:-.02em;line-height:1.1;margin:0}
+h2{font-size:clamp(30px,5.2vw,48px);font-weight:800}
+h3{font-size:20px;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;letter-spacing:.02em;color:var(--blu);text-transform:uppercase}
+.lead{font-size:clamp(17px,2.2vw,20px);color:var(--m);max-width:38rem}
+section{padding:88px 0}
+.center{text-align:center}.center .lead{margin-left:auto;margin-right:auto}
+
+/* barra in alto */
+.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.82);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid rgba(226,232,240,.7)}
+.top .w{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;text-decoration:none;letter-spacing:-.01em}
+.brand img{width:32px;height:32px;border-radius:8px}
+.menu{display:none;gap:28px;font-size:15px;font-weight:500}
+.menu a{text-decoration:none;color:var(--m)}.menu a:hover{color:var(--t)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;font-weight:650;text-decoration:none;white-space:nowrap;transition:transform .15s,box-shadow .15s,background .15s}
+.btn:active{transform:scale(.97)}
+.btn-s{height:38px;padding:0 16px;font-size:15px;background:var(--t);color:#fff}
+.btn-l{height:56px;padding:0 26px;font-size:17px}
+.btn-store{background:#000;color:#fff;box-shadow:0 10px 30px -10px rgba(0,0,0,.6)}
+.btn-store:hover{transform:translateY(-1px);box-shadow:0 16px 36px -12px rgba(0,0,0,.7)}
+.btn-store small{display:block;font-size:11px;font-weight:500;opacity:.75;line-height:1.1}
+.btn-store span{display:block;line-height:1.15;text-align:left}
+.btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;color:#fff;padding:56px 0 0;
+  background:radial-gradient(1200px 600px at 80% -10%,#3B82F6 0%,transparent 60%),radial-gradient(900px 600px at -10% 110%,#22C55E33 0%,transparent 60%),linear-gradient(160deg,#1D4ED8 0%,#1E3A8A 55%,#0B1640 100%)}
+.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1px);background-size:22px 22px;mask-image:linear-gradient(180deg,#000,transparent 80%);-webkit-mask-image:linear-gradient(180deg,#000,transparent 80%);pointer-events:none}
+.hero .w{position:relative;z-index:1;display:grid;gap:48px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 6px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);font-size:14px;font-weight:550;text-decoration:none}
+.pill b{background:#22C55E;color:#04260F;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:800;letter-spacing:.03em;text-transform:uppercase}
+.hero h1{font-size:clamp(40px,8vw,72px);font-weight:850;margin:22px 0 20px;letter-spacing:-.035em}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#86EFAC,#4ADE80);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{color:rgba(255,255,255,.82)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;font-size:15px;color:rgba(255,255,255,.85)}
+.trust span{display:inline-flex;align-items:center;gap:8px}
+.trust svg{flex:none}
+.hero-vis{position:relative;height:440px;display:flex;justify-content:center;align-items:flex-start}
+.hero-vis .phone{position:absolute;width:236px}
+.hero-vis .p1{z-index:2;transform:translateX(-58px) rotate(-4deg);top:10px}
+.hero-vis .p2{z-index:1;transform:translateX(92px) rotate(5deg);top:56px;opacity:.96}
+.float{position:absolute;z-index:3;background:#fff;color:var(--t);border-radius:16px;padding:10px 14px;font-size:14px;font-weight:600;box-shadow:0 20px 40px -12px rgba(2,6,23,.45);display:flex;align-items:center;gap:10px}
+.float .dot{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;color:#fff;flex:none}
+.f1{left:50%;margin-left:-190px;top:250px}
+.f2{left:50%;margin-left:40px;top:12px}
+
+/* telefono */
+.phone{background:#0B0D10;border-radius:46px;padding:9px;box-shadow:0 0 0 1.5px #2A2F37 inset,0 40px 80px -24px rgba(2,6,23,.6),0 18px 36px -18px rgba(2,6,23,.5)}
+.screen{border-radius:38px;overflow:hidden;background:var(--app);position:relative}
+.status{height:38px;display:flex;align-items:center;justify-content:space-between;padding:0 26px 0 30px;font-size:13px;font-weight:650;color:#111}
+.status i{position:absolute;left:50%;top:9px;width:86px;height:24px;margin-left:-43px;background:#0B0D10;border-radius:20px}
+.status .bat{width:22px;height:11px;border:1.5px solid #111;border-radius:3.5px;position:relative;opacity:.9}
+.status .bat::after{content:"";position:absolute;inset:1.5px;right:4px;background:#111;border-radius:1.5px}
+
+/* prima e dopo */
+.vs{display:grid;gap:18px;margin-top:48px}
+.card{border-radius:var(--r);padding:28px;border:1px solid var(--b);background:#fff}
+.card.bad{background:var(--soft);border-color:transparent}
+.card.good{background:linear-gradient(160deg,#EFF6FF,#ECFDF5);border-color:#BFDBFE}
+.card h3{margin-bottom:16px;display:flex;align-items:center;gap:10px}
+.lista{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.lista li{display:flex;gap:12px;align-items:flex-start;color:var(--m)}
+.lista li svg{flex:none;margin-top:3px}
+.good .lista li{color:var(--t)}
+
+/* passi */
+.steps{display:grid;gap:56px;margin-top:56px}
+.step{display:grid;gap:28px;align-items:center}
+.step .phone{width:250px;margin:0 auto}
+.num{width:44px;height:44px;border-radius:14px;background:var(--blu);color:#fff;display:grid;place-items:center;font-weight:800;font-size:19px;margin-bottom:18px;box-shadow:0 10px 24px -10px var(--blu)}
+.step h3{font-size:clamp(24px,3.4vw,32px);font-weight:800;margin-bottom:12px;letter-spacing:-.02em}
+.step p{color:var(--m);font-size:18px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tag{font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--soft);color:var(--t)}
+
+/* funzioni */
+.feat{background:var(--soft)}
+.grid{display:grid;gap:16px;margin-top:48px}
+.f{background:#fff;border-radius:var(--r);padding:26px;border:1px solid var(--b);transition:transform .2s,box-shadow .2s}
+.f:hover{transform:translateY(-3px);box-shadow:0 24px 40px -28px rgba(15,23,42,.35)}
+.f .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;margin-bottom:18px}
+.f h3{margin-bottom:8px}
+.f p{color:var(--m);font-size:16px}
+.b1{background:#DBEAFE;color:var(--blu)}.b2{background:#DCFCE7;color:var(--verde-scuro)}.b3{background:#FEF3C7;color:#B45309}.b4{background:#FCE7F3;color:#BE185D}.b5{background:#EDE9FE;color:#6D28D9}.b6{background:#CFFAFE;color:#0E7490}
+.lettere{display:flex;gap:6px;margin-top:14px}
+.lettere b{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:13px;color:#fff}
+
+/* permessi */
+.nuovo{display:grid;gap:44px;align-items:center}
+.badge-new{display:inline-block;background:#DCFCE7;color:var(--verde-scuro);font-size:13px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:5px 12px;margin-bottom:18px}
+.mock{background:var(--app);border-radius:28px;padding:22px;border:1px solid var(--b);max-width:420px;width:100%;margin:0 auto;box-shadow:0 30px 60px -36px rgba(15,23,42,.45)}
+.riga{background:#fff;border-radius:16px;border:1px solid #E5E7EB;display:flex;align-items:center;justify-content:space-between;padding:12px 12px 12px 16px;position:relative;overflow:hidden;margin-bottom:10px}
+.riga::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--verde)}
+.riga.ass::before{background:var(--rosso)}
+.nome{font-weight:600;font-size:16px}
+.chip{display:inline-block;margin-top:6px;font-size:12.5px;font-weight:650;border-radius:999px;padding:3px 10px}
+.chip.on{background:var(--verde);color:#fff}
+.chip.off{background:#EEF0F3;color:#6B7280}
+.chip.mot{background:#FDE2E2;color:var(--rosso)}
+.btns{display:flex;gap:8px}
+.bt{width:46px;height:40px;border-radius:11px;display:grid;place-items:center;background:#E9EBEF;color:#6B7280}
+.bt.v{background:var(--verde);color:#fff}.bt.r{background:var(--rosso);color:#fff}
+.sheet{margin-top:14px;background:rgba(255,255,255,.96);border-radius:16px;overflow:hidden;border:1px solid #E5E7EB;font-size:15px}
+.sheet .h{padding:12px 16px;text-align:center;border-bottom:1px solid #E5E7EB}
+.sheet .h b{display:block;font-size:13px;color:#6B7280}
+.sheet .h small{font-size:12px;color:#9CA3AF}
+.sheet div.o{padding:11px 16px;text-align:center;color:#2563EB;border-bottom:1px solid #EEF0F3}
+.sheet div.o.sel{font-weight:700}
+.sheet div.o.del{color:#DC2626;border-bottom:0}
+.punti{display:grid;gap:18px;margin-top:28px}
+.punti div{display:flex;gap:14px}
+.punti .k{flex:none;width:34px;height:34px;border-radius:10px;background:#DCFCE7;color:var(--verde-scuro);display:grid;place-items:center;font-weight:800}
+.punti p{color:var(--m)}
+.punti b{color:var(--t)}
+
+/* excel */
+.xls-wrap{margin-top:48px;border-radius:22px;background:#fff;border:1px solid var(--b);box-shadow:0 40px 80px -48px rgba(15,23,42,.5);overflow:hidden}
+.xls-bar{display:flex;align-items:center;gap:10px;padding:12px 16px;background:#107C41;color:#fff;font-size:14px;font-weight:600}
+.xls-bar .x{width:24px;height:24px;border-radius:6px;background:#fff;color:#107C41;display:grid;place-items:center;font-weight:900;font-size:13px}
+.xls-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table.xls{border-collapse:collapse;font-size:13.5px;min-width:820px;width:100%;font-variant-numeric:tabular-nums}
+.xls th,.xls td{border:1px solid #E5E7EB;padding:8px 10px;text-align:center;white-space:nowrap}
+.xls thead th{background:#F8FAFC;color:var(--m);font-weight:600;font-size:12.5px}
+.xls td:first-child,.xls th:first-child{text-align:left;font-weight:600;position:sticky;left:0;background:#fff;z-index:1}
+.xls thead th:first-child{background:#F8FAFC}
+.xls .ch{background:#F1F5F9;color:#94A3B8}
+.xls .pp{background:#ECFDF5;color:var(--verde-scuro);font-weight:700}
+.xls .ab{background:#FEF2F2;color:var(--rosso);font-weight:700}
+.xls .tot{background:#EFF6FF;font-weight:700;color:var(--blu-scuro)}
+.xls-leg{padding:12px 16px;font-size:13px;color:var(--m);border-top:1px solid var(--b);background:#F8FAFC}
+.mini{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:28px;justify-content:center;color:var(--m);font-size:15px}
+.mini span{display:inline-flex;align-items:center;gap:8px}
+
+/* privacy */
+.priv{background:radial-gradient(800px 400px at 90% 0%,#1D4ED855,transparent 60%),#0B1220;color:#fff}
+.priv .lead{color:rgba(255,255,255,.72)}
+.priv .eyebrow{color:#93C5FD}
+.lock{width:72px;height:72px;border-radius:22px;background:linear-gradient(160deg,#22C55E,#15803D);display:grid;place-items:center;margin:0 auto 26px;box-shadow:0 20px 50px -14px rgba(34,197,94,.6)}
+.pgrid{display:grid;gap:14px;margin-top:48px}
+.pg{border-radius:var(--r);padding:24px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09)}
+.pg h3{font-size:18px;margin-bottom:8px;display:flex;align-items:center;gap:10px}
+.pg p{color:rgba(255,255,255,.68);font-size:15.5px}
+.stamp{display:inline-flex;align-items:center;gap:10px;margin-top:36px;padding:10px 18px;border-radius:999px;background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.35);color:#86EFAC;font-weight:650;font-size:15px}
+
+/* faq */
+.faq{max-width:780px;margin:44px auto 0}
+details{border-bottom:1px solid var(--b)}
+summary{list-style:none;cursor:pointer;padding:22px 44px 22px 0;font-weight:650;font-size:18px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:6px;top:50%;width:12px;height:12px;border-right:2.2px solid var(--l);border-bottom:2.2px solid var(--l);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+details p{color:var(--m);padding:0 0 22px}
+details a{color:var(--blu)}
+
+/* finale */
+.fine{padding:0 0 88px}
+.fine-box{border-radius:32px;padding:56px 28px;text-align:center;color:#fff;position:relative;overflow:hidden;background:radial-gradient(700px 300px at 50% -20%,#60A5FA,transparent 70%),linear-gradient(160deg,#1D4ED8,#1E3A8A)}
+.fine-box img{width:84px;height:84px;border-radius:20px;margin:0 auto 22px;box-shadow:0 18px 40px -12px rgba(0,0,0,.5)}
+.fine-box .lead{color:rgba(255,255,255,.8);margin:16px auto 0}
+.fine-box .cta{justify-content:center}
+
+footer{border-top:1px solid var(--b);padding:36px 0 calc(36px + env(safe-area-inset-bottom));font-size:15px;color:var(--m)}
+footer .w{display:grid;gap:20px}
+.flinks{display:flex;flex-wrap:wrap;gap:10px 24px}
+.flinks a{text-decoration:none;color:var(--t);font-weight:550}
+.flinks a:hover{color:var(--blu)}
+
+/* entrata morbida */
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.btn,.f{transition:none}}
+
+@media (min-width:720px){
+  .vs{grid-template-columns:1fr 1fr}
+  .grid{grid-template-columns:1fr 1fr}
+  .pgrid{grid-template-columns:1fr 1fr}
+  .step{grid-template-columns:1fr 1fr;gap:56px}
+  .step.rev .txt{order:2}
+  .hero-vis{height:520px}
+  .hero-vis .phone{width:270px}
+  .f1{margin-left:-230px;top:300px}
+  .f2{margin-left:70px}
+}
+@media (min-width:900px){
+  .menu{display:flex}
+}
+@media (min-width:1000px){
+  section{padding:120px 0}
+  .hero{padding:72px 0 0}
+  .hero .w{grid-template-columns:1.05fr .95fr;align-items:center}
+  .hero-txt{padding-bottom:96px}
+  .hero-vis{height:600px;align-self:end}
+  .hero-vis .phone{width:290px}
+  .hero-vis .p1{top:40px}.hero-vis .p2{top:100px}
+  .f1{top:360px;margin-left:-250px}.f2{top:60px;margin-left:90px}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .pgrid{grid-template-columns:repeat(4,1fr)}
+  .nuovo{grid-template-columns:1fr 1fr;gap:72px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="w">
+    <a class="brand" href="./"><img src="img/icona.png" alt="" width="32" height="32">Cartellino</a>
+    <nav class="menu" aria-label="Sezioni">
+      <a href="#come">Come funziona</a>
+      <a href="#funzioni">Funzioni</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#domande">Domande</a>
+      <a href="guida/">Guida</a>
+    </nav>
+    <a class="btn btn-s" href="https://apps.apple.com/it/app/id6830867330">Scarica gratis</a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="w">
+    <div class="hero-txt">
+      <a class="pill" href="#permessi"><b>Nuovo</b>Permessi a ore, con il totale nel foglio del mese →</a>
+      <h1>Le presenze del personale, <em>in un tocco a testa.</em></h1>
+      <p class="lead">Ogni sera segni chi ha lavorato. A fine mese i giorni di ognuno sono già contati e il foglio per il commercialista è pronto. Pensata per ristoranti, pizzerie e bar.</p>
+      <div class="cta">
+        <a class="btn btn-l btn-store" href="https://apps.apple.com/it/app/id6830867330">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span><small>Gratis per iPhone</small>Scarica dall'App Store</span>
+        </a>
+        <a class="btn btn-l btn-ghost" href="#come">Guarda come funziona</a>
+      </div>
+      <div class="trust">
+        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#4ADE80" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Gratis, senza pubblicità</span>
+        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#4ADE80" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Nessun account</span>
+        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#4ADE80" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>I dati restano sul tuo iPhone</span>
+      </div>
+    </div>
+    <div class="hero-vis" aria-hidden="true">
+      <div class="phone p2"><div class="screen"><div class="status"><span>9:41</span><i></i><span class="bat"></span></div><img src="img/02-mese.png" alt="" width="642" height="1218"></div></div>
+      <div class="phone p1"><div class="screen"><div class="status"><span>9:41</span><i></i><span class="bat"></span></div><img src="img/01-oggi.png" alt="" width="642" height="1218"></div></div>
+      <div class="float f1"><span class="dot" style="background:var(--verde)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Giornata confermata</div>
+      <div class="float f2"><span class="dot" style="background:#107C41;font-weight:900;font-size:13px">X</span>Excel di novembre pronto</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="w center">
+    <span class="eyebrow rv">Il problema</span>
+    <h2 class="rv" style="margin-top:14px">Basta fogli firme e conti a fine mese.</h2>
+    <p class="lead rv" style="margin-top:18px">Il quaderno si perde, il foglio si macchia, e a fine mese tocca ricontare tutto con la calcolatrice. Cartellino fa i conti mentre lavori.</p>
+    <div class="vs" style="text-align:left">
+      <div class="card bad rv">
+        <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E2E8F0"/><path d="M8.5 8.5l7 7m0-7l-7 7" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/></svg>Senza Cartellino</h3>
+        <ul class="lista">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round"/></svg>Fogli e quaderni da tenere in ordine, che spariscono quando servono</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round"/></svg>A fine mese un'ora a ricontare giorni, ferie e malattie</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round"/></svg>Una sera ti dimentichi e il giorno dopo non sai più chi c'era</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round"/></svg>Il commercialista ti richiama perché i conti non tornano</li>
+        </ul>
+      </div>
+      <div class="card good rv">
+        <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#16A34A"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Con Cartellino</h3>
+        <ul class="lista">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#16A34A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Tutto nel telefono che hai già in tasca</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#16A34A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Pochi secondi a sera, un tocco per ogni dipendente</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#16A34A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Un promemoria ti avvisa se non hai ancora segnato la giornata</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#16A34A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>A fine mese mandi il foglio Excel con i totali già fatti</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="come" style="padding-top:0">
+  <div class="w">
+    <div class="center">
+      <span class="eyebrow rv">Come funziona</span>
+      <h2 class="rv" style="margin-top:14px">Tre passi. Il primo lo fai una volta sola.</h2>
+    </div>
+    <div class="steps">
+      <div class="step rv">
+        <div class="txt">
+          <div class="num">1</div>
+          <h3>Aggiungi la tua squadra</h3>
+          <p>Nome e cognome, nient'altro. Chi va via lo disattivi: sparisce dalla lista di ogni giorno, ma i suoi giorni restano nello storico.</p>
+        </div>
+        <div class="phone"><div class="screen"><div class="status"><span>9:41</span><i></i><span class="bat"></span></div><img src="img/03-dipendenti.png" alt="La schermata Dipendenti con l'elenco della squadra" width="642" height="1218" loading="lazy"></div></div>
+      </div>
+      <div class="step rev rv">
+        <div class="txt">
+          <div class="num">2</div>
+          <h3>Ogni sera, un tocco a testa</h3>
+          <p>Presente o assente. Se la squadra è quella di ieri la copi con un tocco, poi confermi la giornata. Per chi è assente puoi segnare il motivo.</p>
+          <div class="tags"><span class="tag">Tutti presenti</span><span class="tag">Copia da ieri</span><span class="tag">Promemoria serale</span></div>
+        </div>
+        <div class="phone"><div class="screen"><div class="status"><span>9:41</span><i></i><span class="bat"></span></div><img src="img/01-oggi.png" alt="La schermata Oggi con presenti e assenti della serata" width="642" height="1218" loading="lazy"></div></div>
+      </div>
+      <div class="step rv">
+        <div class="txt">
+          <div class="num">3</div>
+          <h3>A fine mese è già tutto contato</h3>
+          <p>La griglia del mese ti mostra i giorni di ognuno a colpo d'occhio e quelli rimasti in sospeso. Un tocco su «Esporta e invia» e il foglio Excel parte per il commercialista.</p>
+        </div>
+        <div class="phone"><div class="screen"><div class="status"><span>9:41</span><i></i><span class="bat"></span></div><img src="img/02-mese.png" alt="La griglia del mese con i giorni di ogni dipendente" width="642" height="1218" loading="lazy"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="feat" id="funzioni">
+  <div class="w">
+    <div class="center">
+      <span class="eyebrow rv">Funzioni</span>
+      <h2 class="rv" style="margin-top:14px">Tutto quello che serve.<br>Niente di più.</h2>
+      <p class="lead rv" style="margin-top:18px">Fatta da chi un locale lo gestisce davvero, per essere usata la sera, con una mano, in pochi secondi.</p>
+    </div>
+    <div class="grid">
+      <div class="f rv">
+        <div class="ic b1"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 12.5l4 4L15 8.5M10 16.5l1 1L21 7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Tutti presenti in un tocco</h3>
+        <p>Le sere normali segni l'intera squadra con un solo tocco, oppure copi quella del giorno prima.</p>
+      </div>
+      <div class="f rv">
+        <div class="ic b3"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 16V11a6 6 0 1112 0v5l1.5 2h-15L6 16zM10 21h4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Promemoria serale</h3>
+        <p>All'orario che scegli ti arriva un avviso. Se hai già confermato la giornata, non ti disturba.</p>
+      </div>
+      <div class="f rv">
+        <div class="ic b4"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 7h8M8 12h8M8 17h5M5 3h14v18H5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Motivo delle assenze</h3>
+        <p>Ferie, malattia, riposo o permesso: una lettera nella griglia e un totale per ciascuno nel foglio.</p>
+        <div class="lettere" aria-hidden="true"><b style="background:#2563EB">F</b><b style="background:#DB2777">M</b><b style="background:#64748B">R</b><b style="background:#D97706">P</b></div>
+      </div>
+      <div class="f rv">
+        <div class="ic b5"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5" stroke="currentColor" stroke-width="2"/><path d="M3.5 10h17M8 3v4M16 3v4M9 14.5l6 3m0-3l-6 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <h3>Giorni di chiusura</h3>
+        <p>Riposo settimanale e ferie del locale: in quei giorni niente promemoria e niente da confermare.</p>
+      </div>
+      <div class="f rv">
+        <div class="ic b2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="9" cy="8" r="3.5" stroke="currentColor" stroke-width="2"/><path d="M3 20c.6-3.4 3-5.5 6-5.5s5.4 2.1 6 5.5M16 11l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Lo storico non si perde</h3>
+        <p>Chi non lavora più con te lo disattivi: esce dalla lista di ogni sera, ma i suoi giorni restano negli export.</p>
+      </div>
+      <div class="f rv">
+        <div class="ic b6"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 18a4.5 4.5 0 01-.6-8.96A6 6 0 0118 9a4 4 0 01-1 9H7z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 11v5m0 0l-2-2m2 2l2-2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Backup automatico</h3>
+        <p>Ogni giorno l'app salva una copia da sola. Cambi telefono? La ripristini in un minuto.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="permessi">
+  <div class="w nuovo">
+    <div class="rv">
+      <span class="badge-new">Nuovo nella versione 1.2</span>
+      <h2>Permessi a ore.<br>Finalmente contati.</h2>
+      <p class="lead" style="margin-top:18px">Chi entra più tardi o esce prima ha comunque lavorato. Ora lo segni così com'è: presente, con le sue ore di permesso.</p>
+      <div class="punti">
+        <div><span class="k">1</span><p><b>Un tocco su «+ permesso»</b> sotto il nome, oppure tieni premuta la spunta verde.</p></div>
+        <div><span class="k">2</span><p><b>Scegli la durata</b>, da 30 minuti a 4 ore, a passi di mezz'ora.</p></div>
+        <div><span class="k">3</span><p><b>Nel foglio del mese</b> la cella diventa P-1 e la colonna «Ore permesso» somma tutto da sola.</p></div>
+      </div>
+    </div>
+    <div class="mock rv" aria-hidden="true">
+      <div class="riga"><div><div class="nome">Bianchi Giulia</div><span class="chip on">Permesso 1 h</span></div><div class="btns"><span class="bt v"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="bt"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M7 7l10 10M17 7L7 17" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span></div></div>
+      <div class="riga"><div><div class="nome">Colombo Chiara</div><span class="chip off">+ permesso</span></div><div class="btns"><span class="bt v"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="bt"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M7 7l10 10M17 7L7 17" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span></div></div>
+      <div class="riga ass"><div><div class="nome">Ferrari Luca</div><span class="chip mot">Ferie</span></div><div class="btns"><span class="bt"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="bt r"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M7 7l10 10M17 7L7 17" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span></div></div>
+      <div class="sheet">
+        <div class="h"><b>Permesso di Bianchi Giulia</b><small>Ore di assenza nella giornata lavorata</small></div>
+        <div class="o">30 min</div>
+        <div class="o sel">1 h ✓</div>
+        <div class="o">1 h 30</div>
+        <div class="o del">Togli il permesso</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="feat" id="excel">
+  <div class="w">
+    <div class="center">
+      <span class="eyebrow rv">Il foglio del mese</span>
+      <h2 class="rv" style="margin-top:14px">Quello che il commercialista vuole.<br>Già fatto.</h2>
+      <p class="lead rv" style="margin-top:18px">Un file Excel per mese: i giorni di ognuno, le assenze con il motivo e i totali in fondo alla riga. Lo mandi per email, WhatsApp o dove vuoi, direttamente dall'app.</p>
+    </div>
+    <div class="xls-wrap rv">
+      <div class="xls-bar"><span class="x">X</span>Presenze novembre 2026.xlsx</div>
+      <div class="xls-scroll">
+        <table class="xls">
+          <thead><tr><th>Dipendente</th><th>2<br>L</th><th>3<br>M</th><th>4<br>M</th><th>5<br>G</th><th>6<br>V</th><th>7<br>S</th><th>8<br>D</th><th>Presenze</th><th>Ferie</th><th>Malattia</th><th>Riposo</th><th>Ore permesso</th></tr></thead>
+          <tbody>
+            <tr><td>Bianchi Giulia</td><td class="ch">CH</td><td class="pp">P-1</td><td class="pp">P</td><td class="pp">P</td><td class="pp">P</td><td class="pp">P</td><td class="ab">R</td><td class="tot">5</td><td class="tot">0</td><td class="tot">0</td><td class="tot">1</td><td class="tot">1</td></tr>
+            <tr><td>Colombo Chiara</td><td class="ch">CH</td><td class="pp">P</td><td class="pp">P</td><td class="pp">P-1,5</td><td class="pp">P</td><td class="pp">P</td><td class="pp">P</td><td class="tot">6</td><td class="tot">0</td><td class="tot">0</td><td class="tot">0</td><td class="tot">1,5</td></tr>
+            <tr><td>Esposito Sara</td><td class="ch">CH</td><td class="pp">P</td><td class="ab">M</td><td class="ab">M</td><td class="pp">P</td><td class="pp">P</td><td class="pp">P</td><td class="tot">4</td><td class="tot">0</td><td class="tot">2</td><td class="tot">0</td><td class="tot">0</td></tr>
+            <tr><td>Ferrari Luca</td><td class="ch">CH</td><td class="ab">F</td><td class="ab">F</td><td class="ab">F</td><td class="pp">P</td><td class="pp">P-2</td><td class="pp">P</td><td class="tot">3</td><td class="tot">3</td><td class="tot">0</td><td class="tot">0</td><td class="tot">2</td></tr>
+            <tr><td>Greco Elena</td><td class="ch">CH</td><td class="pp">P</td><td class="pp">P</td><td class="pp">P</td><td class="ab">R</td><td class="pp">P</td><td class="pp">P</td><td class="tot">5</td><td class="tot">0</td><td class="tot">0</td><td class="tot">1</td><td class="tot">0</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="xls-leg">Esempio con dati inventati · P presente · P-1 presente con 1 ora di permesso · F ferie · M malattia · R riposo · CH locale chiuso</div>
+    </div>
+    <div class="mini rv">
+      <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#16A34A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Si apre con Excel, Numbers e Fogli Google</span>
+      <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#16A34A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>L’email del commercialista la salvi una volta</span>
+      <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#16A34A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Anche per i mesi passati</span>
+    </div>
+  </div>
+</section>
+
+<section class="priv" id="privacy">
+  <div class="w center">
+    <div class="lock rv"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="#fff"/><path d="M8 10.5V8a4 4 0 118 0v2.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+    <span class="eyebrow rv">Privacy</span>
+    <h2 class="rv" style="margin-top:14px">I dati dei tuoi dipendenti<br>restano tuoi.</h2>
+    <p class="lead rv" style="margin-top:18px">Cartellino funziona tutto sul tuo iPhone. Nessuno, nemmeno chi l'ha fatta, può vedere quello che ci scrivi.</p>
+    <div class="pgrid" style="text-align:left">
+      <div class="pg rv"><h3>Nessun account</h3><p>Niente registrazione, niente email, niente password. La apri e la usi.</p></div>
+      <div class="pg rv"><h3>Nessun server</h3><p>L'app non manda niente in rete. Funziona anche senza connessione.</p></div>
+      <div class="pg rv"><h3>Nessun tracciamento</h3><p>Niente pubblicità, statistiche o servizi di terze parti dentro l'app.</p></div>
+      <div class="pg rv"><h3>Backup sotto controllo</h3><p>La copia la salvi tu, dove vuoi: File, iCloud Drive o email.</p></div>
+    </div>
+    <div class="stamp rv"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Sull'App Store: «Dati non raccolti»</div>
+  </div>
+</section>
+
+<section id="domande">
+  <div class="w">
+    <div class="center">
+      <span class="eyebrow rv">Domande</span>
+      <h2 class="rv" style="margin-top:14px">Domande frequenti</h2>
+    </div>
+    <div class="faq rv">
+      <details><summary>Quanto costa?</summary><p>Niente. Cartellino è gratis, senza pubblicità e senza abbonamenti.</p></details>
+      <details><summary>Funziona su Android?</summary><p>No, per ora Cartellino è solo per iPhone.</p></details>
+      <details><summary>Serve internet?</summary><p>No. Tutto funziona sul telefono, anche senza connessione. La rete serve solo quando decidi tu di mandare il foglio Excel o una copia del backup.</p></details>
+      <details><summary>Se cambio telefono perdo tutto?</summary><p>No. Se sull'iPhone è attivo il Backup iCloud, dati e copie passano al telefono nuovo. In più puoi mandarti una copia del backup e ripristinarla dalla stessa schermata delle Impostazioni.</p></details>
+      <details><summary>Sostituisce il Libro Unico del Lavoro?</summary><p>No. Cartellino ti aiuta a tenere il conto dei giorni lavorati e delle assenze da passare al commercialista, ma non sostituisce i documenti previsti dalla legge.</p></details>
+      <details><summary>Ho un dubbio o un'idea: a chi scrivo?</summary><p>Scrivi a <a href="mailto:naftalina.plus@gmail.com?subject=Cartellino">naftalina.plus@gmail.com</a>. I permessi a ore sono nati proprio dalla richiesta di un ristoratore. Trovi tutte le istruzioni nella <a href="guida/">guida</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="fine">
+  <div class="w">
+    <div class="fine-box rv">
+      <img src="img/icona.png" alt="" width="84" height="84">
+      <h2>Stasera la giornata la segni in dieci secondi.</h2>
+      <p class="lead">Scarica Cartellino, aggiungi la squadra e sei pronto. Gratis per iPhone.</p>
+      <div class="cta">
+        <a class="btn btn-l btn-store" href="https://apps.apple.com/it/app/id6830867330">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span><small>Gratis per iPhone</small>Scarica dall'App Store</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="w">
+    <a class="brand" href="./"><img src="img/icona.png" alt="" width="32" height="32">Cartellino</a>
+    <div class="flinks">
+      <a href="guida/">Guida e assistenza</a>
+      <a href="privacy/">Informativa privacy</a>
+      <a href="condizioni/">Condizioni d'uso</a>
+      <a href="mailto:naftalina.plus@gmail.com?subject=Cartellino">naftalina.plus@gmail.com</a>
+    </div>
+    <p>Cartellino è un'app di Giancarlo Di Carlo. iPhone e App Store sono marchi di Apple Inc.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
